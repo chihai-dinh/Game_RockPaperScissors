@@ -1,0 +1,111 @@
+=== GLOBAL CHAT LOGS ===
+[21:26:49] 001: Hello mấy cưng
+[21:26:57] 001: Chưa có ai hết à ?
+[21:27:15] ADMIN: Hello tao là ADMIN đây
+
+
+
+=== SYSTEM LOGS ===
+[21:23:40] [INFO] GUI Initialized. Ready to start.
+[21:26:20] [SUCCESS] Server started on 0.0.0.0:8888
+[21:26:20] [SUCCESS] Server listening on 0.0.0.0:8888
+[21:26:38] [INFO] Connection request from ('127.0.0.1', 62103)
+[21:26:38] [SUCCESS] Player '001' joined from 127.0.0.1
+[21:27:00] [INFO] Connection request from ('127.0.0.1', 58627)
+[21:27:00] [SUCCESS] Admin connected from 127.0.0.1
+[21:28:40] [INFO] Connection request from ('127.0.0.1', 65103)
+[21:28:40] [SUCCESS] Player '002' joined from 127.0.0.1
+[21:28:52] [INFO] Connection request from ('127.0.0.1', 65107)
+[21:28:52] [SUCCESS] Player '003' joined from 127.0.0.1
+[21:28:56] [INFO] Connection request from ('127.0.0.1', 65109)
+[21:28:56] [SUCCESS] Player '004' joined from 127.0.0.1
+[21:29:01] [INFO] Connection request from ('127.0.0.1', 65113)
+[21:29:01] [SUCCESS] Player '005' joined from 127.0.0.1
+[21:29:05] [INFO] Connection request from ('127.0.0.1', 65115)
+[21:29:05] [SUCCESS] Player '006' joined from 127.0.0.1
+[21:29:10] [INFO] Connection request from ('127.0.0.1', 65119)
+[21:29:10] [SUCCESS] Player '007' joined from 127.0.0.1
+[21:29:14] [INFO] Connection request from ('127.0.0.1', 65121)
+[21:29:14] [SUCCESS] Player '008' joined from 127.0.0.1
+[21:29:22] [GAME] 🎮 TOURNAMENT STARTED!
+[21:29:24] [GAME] ━━━ TỨ KẾT (Target: 3) ━━━
+[21:29:24] [INFO] Match 1: 005 vs 006
+[21:29:24] [INFO] Match 2: 007 vs 001
+[21:29:24] [INFO] Match 3: 003 vs 002
+[21:29:24] [INFO] Match 4: 004 vs 008
+[21:29:53] [INFO] [M2] Result: 007 thắng (1-0)
+[21:29:55] [INFO] [M2] Result: 007 thắng (2-0)
+[21:29:56] [INFO] [M2] Result: 007 thắng (3-0)
+[21:29:56] [SUCCESS] ✓ Match 2 Done: 007 wins!
+[21:30:08] [ERROR] Error handling client ('127.0.0.1', 62103): [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:30:08] [WARNING] Player '001' disconnected
+[21:30:23] [INFO] [M3] Result: HÒA (0-0)
+[21:30:24] [INFO] [M3] Result: 003 thắng (1-0)
+[21:30:25] [INFO] [M3] Result: 003 thắng (2-0)
+[21:30:26] [INFO] [M3] Result: 003 thắng (3-0)
+[21:30:27] [SUCCESS] ✓ Match 3 Done: 003 wins!
+[21:30:38] [ERROR] Error handling client ('127.0.0.1', 65103): [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:30:38] [WARNING] Player '002' disconnected
+[21:30:47] [INFO] [M1] Result: HÒA (0-0)
+[21:30:48] [INFO] [M1] Result: HÒA (0-0)
+[21:30:50] [INFO] [M1] Result: 006 thắng (0-1)
+[21:30:51] [INFO] [M1] Result: 006 thắng (0-2)
+[21:30:53] [INFO] [M1] Result: 006 thắng (0-3)
+[21:30:53] [SUCCESS] ✓ Match 1 Done: 006 wins!
+[21:31:04] [ERROR] Error handling client ('127.0.0.1', 65113): [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:04] [WARNING] Player '005' disconnected
+[21:31:31] [INFO] [M4] Result: HÒA (0-0)
+[21:31:35] [INFO] [M4] Result: 004 thắng (1-0)
+[21:31:36] [INFO] [M4] Result: 004 thắng (2-0)
+[21:31:43] [INFO] [M4] Result: 004 thắng (3-0)
+[21:31:43] [SUCCESS] ✓ Match 4 Done: 004 wins!
+[21:31:48] [GAME] ━━━ BÁN KẾT (Target: 5) ━━━
+[21:31:48] [INFO] Match 1: 006 vs 004
+[21:31:48] [INFO] Match 2: 003 vs 007
+[21:32:11] [ERROR] Error handling client ('127.0.0.1', 65121): [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:11] [WARNING] Player '008' disconnected
+[21:32:18] [INFO] [M2] Result: HÒA (0-0)
+[21:32:19] [INFO] [M2] Result: HÒA (0-0)
+[21:32:21] [INFO] [M2] Result: HÒA (0-0)
+[21:32:22] [INFO] [M2] Result: HÒA (0-0)
+[21:32:25] [INFO] [M2] Result: 007 thắng (0-1)
+[21:32:32] [INFO] [M2] Result: 003 thắng (1-1)
+[21:32:35] [INFO] [M2] Result: 007 thắng (1-2)
+[21:32:38] [INFO] [M2] Result: 007 thắng (1-3)
+[21:32:45] [INFO] [M2] Result: 003 thắng (2-3)
+[21:32:53] [INFO] [M2] Result: 003 thắng (3-3)
+[21:32:59] [INFO] [M2] Result: 003 thắng (4-3)
+[21:33:01] [INFO] [M2] Result: HÒA (4-3)
+[21:33:04] [INFO] [M2] Result: 003 thắng (5-3)
+[21:33:04] [SUCCESS] ✓ Match 2 Done: 003 wins!
+[21:33:15] [ERROR] Error handling client ('127.0.0.1', 65119): [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:15] [WARNING] Player '007' disconnected
+[21:33:33] [INFO] [M1] Result: HÒA (0-0)
+[21:33:38] [INFO] [M1] Result: 006 thắng (1-0)
+[21:33:40] [INFO] [M1] Result: 004 thắng (1-1)
+[21:33:41] [INFO] [M1] Result: 006 thắng (2-1)
+[21:33:43] [INFO] [M1] Result: 006 thắng (3-1)
+[21:33:45] [INFO] [M1] Result: HÒA (3-1)
+[21:33:46] [INFO] [M1] Result: HÒA (3-1)
+[21:33:48] [INFO] [M1] Result: 004 thắng (3-2)
+[21:33:49] [INFO] [M1] Result: 006 thắng (4-2)
+[21:33:50] [INFO] [M1] Result: HÒA (4-2)
+[21:33:51] [INFO] [M1] Result: HÒA (4-2)
+[21:33:53] [INFO] [M1] Result: HÒA (4-2)
+[21:33:54] [INFO] [M1] Result: 006 thắng (5-2)
+[21:33:54] [SUCCESS] ✓ Match 1 Done: 006 wins!
+[21:33:59] [GAME] ━━━ CHUNG KẾT (Target: 5) ━━━
+[21:33:59] [INFO] Match 1: 003 vs 006
+[21:34:05] [ERROR] Error handling client ('127.0.0.1', 65109): [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:05] [WARNING] Player '004' disconnected
+[21:34:15] [INFO] [M1] Result: 006 thắng (0-1)
+[21:34:17] [INFO] [M1] Result: 006 thắng (0-2)
+[21:34:18] [INFO] [M1] Result: 006 thắng (0-3)
+[21:34:20] [INFO] [M1] Result: 006 thắng (0-4)
+[21:34:21] [INFO] [M1] Result: 006 thắng (0-5)
+[21:34:21] [SUCCESS] ✓ Match 1 Done: 006 wins!
+[21:34:24] [GAME] 🏆 CHAMPION: 006 🏆
+[21:34:24] [INFO] Final Ranking sent.
+[21:34:34] [ERROR] Error handling client ('127.0.0.1', 65107): [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:34] [WARNING] Player '003' disconnected
+

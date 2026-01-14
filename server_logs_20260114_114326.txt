@@ -1,0 +1,22 @@
+[11:39:41] Server ready to start...
+[11:39:43] Server started on 0.0.0.0:8888
+[11:39:43] Server listening on ('0.0.0.0', 8888)
+[11:40:18] New connection from ('127.0.0.1', 64487)
+[11:40:18] Player 'Hai001' joined from 127.0.0.1
+[11:40:35] Chat - Hai001: Hello
+[11:41:36] New connection from ('127.0.0.1', 65471)
+[11:41:36] Player '002' joined from 127.0.0.1
+[11:41:49] New connection from ('127.0.0.1', 61824)
+[11:41:49] Player '003' joined from 127.0.0.1
+[11:41:58] New connection from ('127.0.0.1', 57962)
+[11:41:58] Player '004' joined from 127.0.0.1
+[11:42:07] New connection from ('127.0.0.1', 57966)
+[11:42:07] Player '005' joined from 127.0.0.1
+[11:42:23] New connection from ('127.0.0.1', 57967)
+[11:42:23] Player '006' joined from 127.0.0.1
+[11:42:34] New connection from ('127.0.0.1', 54808)
+[11:42:34] Player '007' joined from 127.0.0.1
+[11:43:00] New connection from ('127.0.0.1', 62731)
+[11:43:00] Player '008' joined from 127.0.0.1
+[11:43:17] Logs saved to server_logs_20260114_114317.txt
+

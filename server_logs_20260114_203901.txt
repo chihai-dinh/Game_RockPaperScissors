@@ -1,0 +1,29 @@
+[20:30:15] Server ready to start...
+[20:30:37] Server started on 0.0.0.0:8888
+[20:30:37] Server listening on 0.0.0.0:8888
+[20:30:43] New connection from ('127.0.0.1', 54908)
+[20:30:43] Admin connected from 127.0.0.1
+[20:30:53] New connection from ('127.0.0.1', 54913)
+[20:30:53] Player 'BichThao' joined from 127.0.0.1
+[20:31:18] Chat - BichThao: Haha
+[20:35:43] Error handling client ('127.0.0.1', 54913): [WinError 10054] An existing connection was forcibly closed by the remote host
+[20:35:43] Player 'BichThao' disconnected
+[20:36:00] New connection from ('127.0.0.1', 63359)
+[20:36:00] Player '001' joined from 127.0.0.1
+[20:37:20] New connection from ('127.0.0.1', 58355)
+[20:37:20] Player '002' joined from 127.0.0.1
+[20:37:26] New connection from ('127.0.0.1', 58357)
+[20:37:26] Player '003' joined from 127.0.0.1
+[20:37:31] New connection from ('127.0.0.1', 58361)
+[20:37:31] Player '004' joined from 127.0.0.1
+[20:37:37] New connection from ('127.0.0.1', 58363)
+[20:37:37] Player '005' joined from 127.0.0.1
+[20:37:41] New connection from ('127.0.0.1', 58367)
+[20:37:41] Player '006' joined from 127.0.0.1
+[20:37:46] New connection from ('127.0.0.1', 58369)
+[20:37:46] Player '007' joined from 127.0.0.1
+[20:37:52] New connection from ('127.0.0.1', 58373)
+[20:37:52] Player '008' joined from 127.0.0.1
+[20:38:07] New connection from ('127.0.0.1', 58388)
+[20:38:38] Error handling client ('127.0.0.1', 58388): [WinError 10054] An existing connection was forcibly closed by the remote host
+
